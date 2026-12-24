@@ -27,13 +27,13 @@
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=python,fastapi,pytorch,opencv,postgres,sqlite,docker,git,linux,html,css,js&perline=6)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,fastapi,pytorch,opencv,postgres,sqlite,docker,git,linux)](https://skillicons.dev)
 
 </div>
 
 | Направление | Инструменты и технологии |
 | :--- | :--- |
-| **Языки и Backend** | `Python` · `SQL` · `FastAPI` · `REST API (OpenAPI)` · `JWT` · `HTML5` · `CSS3` · `JavaScript` |
+| **Языки и Backend** | `Python` · `SQL` · `FastAPI` · `REST API (OpenAPI)` · `JWT` · `HTML5 / CSS3 / JS` |
 | **AI, Machine Learning и CV** | `PyTorch` · `OpenCV` · `Hugging Face Transformers` · `CatBoost` · `OCR / NLP` · `FP16 / torch.compile` |
 | **Боты и инфраструктура** | `Python Telegram Bot API` · `PostgreSQL` · `SQLite` · `Docker` · `Git` · `Linux` |
 
