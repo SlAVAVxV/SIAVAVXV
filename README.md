@@ -1,27 +1,44 @@
-### 👋 Привет! Меня зовут Вячеслав (`SIAVAVxV`)
+<div align="center">
 
-**🎓 Студент выпускного курса «Прикладная информатика (ИИ и большие данные)» | Python & AI/ML Developer**
+# Привет! Меня зовут Вячеслав (`SIAVAVxV`) 👋
 
-Инженер систем промышленной автоматизации с 4+ годами опыта на производстве и практическим стеком в разработке на Python, машинном обучении и оптимизации нейросетей.
+**Junior Python & AI/ML Developer | Инженер систем промышленной автоматизации**
 
-* 🚀 **Сейчас работаю над:** дипломом по генеративному ИИ (преобразование видео в игровые среды) и прикладными AI-сервисами.
-* 🔬 **Фокус:** Backend (FastAPI, Telegram-боты), Computer Vision (PyTorch, OpenCV, SAM 2), NLP/OCR и оптимизация инференса на GPU.
-* 📂 **Главное портфолио с кодом:** [Перейти в репозиторий `portfolio`](https://github.com)
+[![Telegram](https://shields.io)](https://t.me)
+[![Email](https://shields.io)](mailto:svyacheslaw21@gmail.com)
+[![Portfolio](https://shields.io)](https://github.com)
+
+</div>
+
+---
+
+### 👨‍💻 Обо мне
+Инженер с 4+ годами опыта в промышленной автоматизации (ОНПЗ) и студент выпускного курса университета «Синергия» по направлению **«Прикладная информатика (Искусственный интеллект и большие данные)»**. Соединяю реальный производственный опыт с разработкой на Python, созданием ML-моделей и оптимизацией нейросетей.
+
+* 🚀 **Текущий фокус:** Дипломный проект по генеративному ИИ (преобразование видео в игровые среды) и разработка прикладных AI-сервисов.
+* ⚙️ **Чем занимаюсь:** Backend-разработка (FastAPI, Telegram-боты), Computer Vision (PyTorch, OpenCV, SAM 2), OCR/NLP-пайплайны и ускорение инференса на GPU.
+* 📂 **Все проекты с кодом и описанием:** [Перейти в репозиторий `portfolio` →](https://github.com)
 
 ---
 
 ### 🛠 Технологический стек
 
+**Языки и Backend:**  
 ![Python](https://shields.io)
-![PyTorch](https://shields.io)
 ![FastAPI](https://shields.io)
-![Docker](https://shields.io)
+![SQL](https://shields.io)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
+
+**AI, Machine Learning и CV:**  
+![PyTorch](https://shields.io)
+![OpenCV](https://shields.io)
+![HuggingFace](https://shields.io)
+![CatBoost](https://shields.io)
+
+**Базы данных и инфраструктура:**  
 ![PostgreSQL](https://shields.io)
+![SQLite](https://shields.io)
+![Docker](https://shields.io)
 ![Git](https://shields.io)
-
----
-
-### 📬 Связаться со мной
-
-[![Telegram](https://shields.io)](https://t.me)
-[![Email](https://shields.io)](mailto:svyacheslaw21@gmail.com)
