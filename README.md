@@ -1,31 +1,27 @@
-### 👋 Привет! Меня зовут Вячеслав (SIAVAVXV)
+### 👋 Привет! Меня зовут Вячеслав (`SIAVAVxV`)
 
-**💻 Студент Прикладной информатики | AI & GameDev Developer**
+**🎓 Студент выпускного курса «Прикладная информатика (ИИ и большие данные)» | Python & AI/ML Developer**
 
-🚀 **Сейчас работаю над:** Дипломом по генеративному ИИ (преобразование видео в игры).  
-🌱 **Углубленно изучаю:** Computer Vision (SAM 2), LLMs и MLOps.  
-📫 **Связаться со мной:** [Telegram](https://t.me/@AIGenesiss) | Email: svyacheslaw21@gmail.com  
+Инженер систем промышленной автоматизации с 4+ годами опыта на производстве и практическим стеком в разработке на Python, машинном обучении и оптимизации нейросетей.
 
----
-
-**Мой технологический стек:**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+* 🚀 **Сейчас работаю над:** дипломом по генеративному ИИ (преобразование видео в игровые среды) и прикладными AI-сервисами.
+* 🔬 **Фокус:** Backend (FastAPI, Telegram-боты), Computer Vision (PyTorch, OpenCV, SAM 2), NLP/OCR и оптимизация инференса на GPU.
+* 📂 **Главное портфолио с кодом:** [Перейти в репозиторий `portfolio`](https://github.com)
 
 ---
 
-### 📊 Моя активность на GitHub
+### 🛠 Технологический стек
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SIAVAVXV&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" />
-</p>
+![Python](https://shields.io)
+![PyTorch](https://shields.io)
+![FastAPI](https://shields.io)
+![Docker](https://shields.io)
+![PostgreSQL](https://shields.io)
+![Git](https://shields.io)
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SIAVAVXV&theme=dark&hide_border=true" alt="GitHub Streak" />
-</p>
+---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SIAVAVXV&layout=compact&theme=dark&hide_border=true" alt="Top Langs" />
-</p>
+### 📬 Связаться со мной
+
+[![Telegram](https://shields.io)](https://t.me)
+[![Email](https://shields.io)](mailto:svyacheslaw21@gmail.com)
